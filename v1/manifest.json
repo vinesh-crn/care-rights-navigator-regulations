@@ -1,0 +1,89 @@
+{
+  "version": "2026.06.14",
+  "bundles": [
+    {
+      "programCode": "IHSS",
+      "regionCode": "CA",
+      "displayName": "California IHSS Regulations",
+      "snapshots": [
+        {
+          "codeSection": "MPP 30-763",
+          "plainLanguageDesc": "What kinds of help IHSS can pay for at home",
+          "sourceUrl": "https://www.cdss.ca.gov/inforesources/letters-regulations/legislation-and-regulations/social-services-regulations",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/mpp-30-763.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "MPP 30-757",
+          "plainLanguageDesc": "How your hours are decided, and what the assessment should reflect",
+          "sourceUrl": "https://www.cdss.ca.gov/inforesources/letters-regulations/legislation-and-regulations/social-services-regulations",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/mpp-30-757.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "W&I 12300-12317",
+          "plainLanguageDesc": "Your right to in-home care, and who qualifies",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=12300.",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/wic-12300-12317.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "ACL 19-108",
+          "plainLanguageDesc": "How counties are told to assess IHSS needs fairly",
+          "sourceUrl": "https://www.cdss.ca.gov/inforesources/letters-regulations/legislation-and-regulations/all-county-letters",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/acl-19-108.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "MPP 22-072",
+          "plainLanguageDesc": "What evidence you can bring to a hearing, and how it's used",
+          "sourceUrl": "https://www.cdss.ca.gov/inforesources/letters-regulations/legislation-and-regulations/social-services-regulations",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/mpp-22-072.pdf",
+          "sha256": "PENDING"
+        }
+      ]
+    },
+    {
+      "programCode": "Regional_Center",
+      "regionCode": "CA",
+      "displayName": "California Regional Center Regulations",
+      "snapshots": [
+        {
+          "codeSection": "W&I 4500-4519",
+          "plainLanguageDesc": "Your loved one's rights to services under the Lanterman Act",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4500.",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/wic-4500-4519.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "Title 17 CCR 50000+",
+          "plainLanguageDesc": "The standards regional centers follow for services",
+          "sourceUrl": "https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?guid=I8B8B8E00D45111DEB97CF67CD0B99467",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/ccr-17-50000.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "DDS Service Standards",
+          "plainLanguageDesc": "What the state expects regional centers to provide",
+          "sourceUrl": "https://www.dds.ca.gov/rc/",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/dds-service-standards.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "W&I 4701",
+          "plainLanguageDesc": "Your right to a fair hearing if services are denied or changed",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4701.",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/wic-4701.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "W&I 4646",
+          "plainLanguageDesc": "How the IPP is built around your loved one's needs and choices",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.",
+          "pdfUrl": "https://mntraai.github.io/care-rights-navigator-regulations/v1/pdfs/wic-4646.pdf",
+          "sha256": "PENDING"
+        }
+      ]
+    }
+  ]
+}
