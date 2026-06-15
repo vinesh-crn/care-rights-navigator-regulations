@@ -47,6 +47,26 @@ not committed to git history until then.
 | W&I 4701 | Your right to a fair hearing if services are denied or changed | leginfo.legislature.ca.gov (WIC §4701) | pending | PENDING | desc ✓, PDF pending |
 | W&I 4646 | How the IPP is built around your loved one's needs and choices | leginfo.legislature.ca.gov (WIC §4646) | pending | PENDING | desc ✓, PDF pending |
 
+## CDSS Hearing — California Fair Hearing Regulations
+
+| Code section | Plain-language description | Source | PDF | SHA-256 | Review |
+|---|---|---|---|---|---|
+| MPP 22-001 | What your rights are at a fair hearing | CDSS State Hearings | pending | PENDING | desc ✓, PDF pending |
+| MPP 22-072 | What evidence you can bring to a hearing, and how it's used | CDSS State Hearings | pending | PENDING | desc ✓, PDF pending |
+| MPP 22-074 | Your right to ask for more time before a hearing | CDSS State Hearings | pending | PENDING | desc ✓, PDF pending |
+| W&I 10950-10960 | How fair hearings work, from start to finish | leginfo.legislature.ca.gov (WIC §10950 et seq.) | pending | PENDING | desc ✓, PDF pending |
+| ACL Hearing Timelines | How quickly a hearing and its decision should happen | CDSS All County Letters (verify exact ACL number) | pending | PENDING | desc ✓, ACL # + PDF pending |
+
+## IEP — California Special Education (IEP) Regulations
+
+| Code section | Plain-language description | Source | PDF | SHA-256 | Review |
+|---|---|---|---|---|---|
+| IDEA 1415 | The protections you and your child have in the IEP process | sites.ed.gov/idea (20 U.S.C. §1415) | pending | PENDING | desc ✓, PDF pending |
+| Cal Ed 56000-56050 | Your child's right to special education in California | leginfo.legislature.ca.gov (EDC §56000 et seq.) | pending | PENDING | desc ✓, PDF pending |
+| Cal Ed 56341 | Who takes part in your child's IEP meeting | leginfo.legislature.ca.gov (EDC §56341) | pending | PENDING | desc ✓, PDF pending |
+| IEP Due Process Timelines | The timelines for asking for a due process hearing | leginfo.legislature.ca.gov (EDC §56505) | pending | PENDING | desc ✓, PDF pending |
+| CDE Special Education Rights | A plain-language guide to your special education rights | cde.ca.gov (Procedural Safeguards) | pending | PENDING | desc ✓, PDF pending |
+
 ---
 
 ## Deploy

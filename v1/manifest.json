@@ -1,5 +1,5 @@
 {
-  "version": "2026.06.14",
+  "version": "2026.06.14.2",
   "bundles": [
     {
       "programCode": "IHSS",
@@ -81,6 +81,90 @@
           "plainLanguageDesc": "How the IPP is built around your loved one's needs and choices",
           "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.",
           "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/wic-4646.pdf",
+          "sha256": "PENDING"
+        }
+      ]
+    },
+    {
+      "programCode": "CDSS_Hearing",
+      "regionCode": "CA",
+      "displayName": "California Fair Hearing Regulations",
+      "snapshots": [
+        {
+          "codeSection": "MPP 22-001",
+          "plainLanguageDesc": "What your rights are at a fair hearing",
+          "sourceUrl": "https://www.cdss.ca.gov/inforesources/cdss-programs/state-hearings",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/mpp-22-001.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "MPP 22-072",
+          "plainLanguageDesc": "What evidence you can bring to a hearing, and how it's used",
+          "sourceUrl": "https://www.cdss.ca.gov/inforesources/cdss-programs/state-hearings",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/mpp-22-072.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "MPP 22-074",
+          "plainLanguageDesc": "Your right to ask for more time before a hearing",
+          "sourceUrl": "https://www.cdss.ca.gov/inforesources/cdss-programs/state-hearings",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/mpp-22-074.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "W&I 10950-10960",
+          "plainLanguageDesc": "How fair hearings work, from start to finish",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=10950.",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/wic-10950-10960.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "ACL Hearing Timelines",
+          "plainLanguageDesc": "How quickly a hearing and its decision should happen",
+          "sourceUrl": "https://www.cdss.ca.gov/inforesources/letters-regulations/legislation-and-regulations/all-county-letters",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/acl-hearing-timelines.pdf",
+          "sha256": "PENDING"
+        }
+      ]
+    },
+    {
+      "programCode": "IEP",
+      "regionCode": "CA",
+      "displayName": "California Special Education (IEP) Regulations",
+      "snapshots": [
+        {
+          "codeSection": "IDEA 1415",
+          "plainLanguageDesc": "The protections you and your child have in the IEP process",
+          "sourceUrl": "https://sites.ed.gov/idea/statute-chapter-33/subchapter-ii/1415",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/idea-1415.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "Cal Ed 56000-56050",
+          "plainLanguageDesc": "Your child's right to special education in California",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=56000.",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/cal-ed-56000-56050.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "Cal Ed 56341",
+          "plainLanguageDesc": "Who takes part in your child's IEP meeting",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=56341.",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/cal-ed-56341.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "IEP Due Process Timelines",
+          "plainLanguageDesc": "The timelines for asking for a due process hearing",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=56505.",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/iep-due-process-timelines.pdf",
+          "sha256": "PENDING"
+        },
+        {
+          "codeSection": "CDE Special Education Rights",
+          "plainLanguageDesc": "A plain-language guide to your special education rights",
+          "sourceUrl": "https://www.cde.ca.gov/sp/se/qa/pseprocsfegms.asp",
+          "pdfUrl": "https://vinesh-crn.github.io/care-rights-navigator-regulations/v1/pdfs/cde-special-education-rights.pdf",
           "sha256": "PENDING"
         }
       ]
